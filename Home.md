@@ -18,7 +18,7 @@ Example of Abstract class
  Interface looks like class but it is not a class.An interface can have methods and variables just like the class but the methods declared in interface are by default abstract . Also, the variables declared in an interface are public, static & final by default. We will discuss these points in detail later in this post.
 
 ## What is the use of interfaces?
-       As stated above they are used for abstraction. Since methods in interfaces does not have body, they have to be implemented by the class before you can access them. The class that implements interface must implement all the methods of that interface. Also, java programming language does not support multiple inheritance, using interfaces we can achieve this as a class can implement more than one interfaces, however it cannot extend more than one classes.
+   As stated above they are used for abstraction. Since methods in interfaces does not have body, they have to be implemented by the class before you can access them. The class that implements interface must implement all the methods of that interface. Also, java programming language does not support multiple inheritance, using interfaces we can achieve this as a class can implement more than one interfaces, however it cannot extend more than one classes.
 
 ## Declaration:
 Interfaces are declared by specifying a keyword “interface”. E.g.:
